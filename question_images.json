@@ -1,0 +1,64 @@
+[
+    {
+      "questionNo": "Q1.",
+      "question": "Which word rhymes with \"cat\"?<br><img width='25%' src='1.png'/>",
+      "image": "1.png",
+      "optionsImages": [
+        "1.jpg",
+        "2.jpg",
+        "3.jpg",
+        "4.jpg"
+      ],
+      "correct": 1
+    },
+    {
+      "questionNo": "Q2.",
+      "question": "What rhymes with \"sun\"?<br><img width='25%' src='2.png'/>",
+      "image": "2.png",
+      "optionsImages": [
+        "5.jpg",
+        "6.jpg",
+        "7.jpg",
+        "8.jpg"
+      ],
+      "correct": 2
+    },
+    {
+      "questionNo": "Q3.",
+      "question": "Which word rhymes with \"ball\"?<br><img width='25%' src='3.png'/>",
+      "image": "3.png",
+      "optionsImages": [
+        "9.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg"
+      ],
+      "correct": 0
+    },
+    {
+      "questionNo": "Q4.",
+      "question": "What rhymes with \"king\"?<br><img width='25%' src='4.png'/>",
+      "image": "4.png",
+      "optionsImages": [
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg"
+      ],
+      "correct": 1
+    }
+    ,
+    {
+      "questionNo": "Q5.",
+      "question": "What rhymes with \"bee\"?",
+      "image": "5.png",
+      "optionsImages": [
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg"
+      ],
+      "correct": 2
+    }
+  ]
+  
